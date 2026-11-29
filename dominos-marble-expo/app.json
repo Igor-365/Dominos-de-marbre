@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Dominos Marble",
+    "slug": "dominos-marble",
+    "version": "1.1.1",
+    "orientation": "default",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#050506",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.marbledominos.jeu"
+    },
+    "android": {
+      "package": "com.marbledominos.jeu",
+      "versionCode": 3,
+      "backgroundColor": "#050506",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-foreground.png",
+        "backgroundImage": "./assets/adaptive-background.png"
+      }
+    },
+    "icon": "./assets/icon.png",
+    "plugins": [
+      "expo-iap"
+    ],
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#050506"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "57796159-8f1f-457b-8efc-912be3b4c635"
+      }
+    },
+    "owner": "igor-365"
+  }
+}

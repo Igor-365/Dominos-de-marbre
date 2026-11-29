@@ -1,0 +1,41 @@
+{
+ "name": "Dominos de Marbre – Jeu de dominos",
+ "short_name": "Dominos de Marbre",
+ "description": "Dominos sur plateau de marbre : contre l’IA ou à deux, 14 langues, hors ligne.",
+ "id": "./",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "display_override": [
+  "window-controls-overlay",
+  "standalone"
+ ],
+ "orientation": "any",
+ "background_color": "#050506",
+ "theme_color": "#050506",
+ "lang": "fr",
+ "categories": [
+  "games",
+  "board"
+ ],
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

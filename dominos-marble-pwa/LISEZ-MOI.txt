@@ -1,0 +1,32 @@
+DOMINOS DE MARBRE – VERSION INSTALLABLE (PC, tablette, Mac, Chromebook)
+
+Ce dossier contient le jeu complet. Une fois hébergé, il s'installe comme une vraie application
+(icône sur le bureau ou l'écran d'accueil, fenêtre à part) et fonctionne ensuite sans connexion.
+
+1) HÉBERGER LE DOSSIER (gratuit, 2 minutes)
+   Le plus simple : Netlify Drop
+   - Va sur https://app.netlify.com/drop
+   - Glisse tout le dossier « dominos-marble-pwa » dans la zone indiquée.
+   - Netlify te donne une adresse en https://... : c'est l'adresse de ton jeu.
+   (Alternatives gratuites : GitHub Pages, Cloudflare Pages.)
+
+2) INSTALLER
+   - PC Windows / Mac / Chromebook (Chrome ou Edge) : ouvre l'adresse, puis clique sur l'icône
+     « Installer » à droite de la barre d'adresse (ou menu ⋮ > « Installer Dominos de Marbre »).
+   - Tablette ou téléphone Android (Chrome) : menu ⋮ > « Installer l'application ».
+   - iPad / iPhone (Safari) : bouton Partager > « Sur l'écran d'accueil ».
+
+3) PROJECTION SUR GRAND ÉCRAN
+   - Branche le PC au projecteur ou à la télé, ouvre le jeu et clique sur « Plein écran » (ou F11).
+   - La table s'adapte à la hauteur de l'écran et l'interface s'agrandit en 1080p, 1440p et 4K.
+   - L'affichage est vectoriel : il reste net quelle que soit la définition.
+
+4) SANS HÉBERGEMENT
+   Double-clique sur index.html : le jeu s'ouvre dans le navigateur, hors ligne.
+   (Dans ce mode il n'est pas « installable », mais il se joue normalement.)
+
+5) METTRE À JOUR
+   Remplace le dossier sur Netlify par la nouvelle version (même glisser-déposer).
+   L'application se met à jour toute seule à la prochaine ouverture.
+
+Les parties en cours, les réglages et la langue sont enregistrés sur chaque appareil.
